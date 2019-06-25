@@ -25,4 +25,12 @@ Appschopper is the most popular name among the section of Mobile Application Dev
 * Listed in Mobile Application directory.
 * Long list of satisfied customers and results.
 
-Links: https://www.appschopper.com/
+**Website:** https://www.appschopper.com/
+
+**Social links: **
+
+* Facebook: https://www.facebook.com/appschopper 
+* Twitter: https://twitter.com/appschopper 
+* LinkedIn: https://www.linkedin.com/company/appschopper 
+* Instagram: https://www.instagram.com/appschopper_/ 
+* Pinterest: https://www.pinterest.com/appschopper/
